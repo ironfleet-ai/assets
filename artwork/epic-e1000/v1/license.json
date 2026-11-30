@@ -1,0 +1,12 @@
+{
+  "key": "epic-e1000",
+  "version": "v1",
+  "subject": "Epic Aircraft E1000, N333AX, side view",
+  "source": "E1000-AX-2026-Side-Pilot.jpg (from the Epic title slide, epictitlepage.pptx); kept in brandkit/artwork/sources/epic-e1000/",
+  "owner": "Epic Aircraft",
+  "rendered": "brandkit/artwork/render_dark_studio.py (title slide recipe)",
+  "publicWebUse": "to-confirm",
+  "permission": "Confirm with Epic that Ironfleet may show this image on its sign-in pages for Epic users.",
+  "usage": "Epic sign-in only until permission covers other E1000 operators",
+  "expires": null
+}

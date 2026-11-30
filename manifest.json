@@ -1,0 +1,21 @@
+{
+  "description": "Artwork the sign-in theme may show. The theme falls back to 'default' for an unknown key, a missing version, or a license that is not cleared for public web use or has expired. While 'default' has no version, the theme shows its plain gradient.",
+  "files": [
+    "hero-3840x2160.webp",
+    "hero-1920x1080.webp",
+    "signin-panel-1520x1800.webp",
+    "signin-panel-760x900.webp"
+  ],
+  "artwork": {
+    "default": {
+      "label": "Ironfleet default",
+      "current": null,
+      "versions": []
+    },
+    "epic-e1000": {
+      "label": "Epic Aircraft E1000",
+      "current": "v1",
+      "versions": ["v1"]
+    }
+  }
+}
