@@ -17,13 +17,14 @@
       "current": "v1",
       "versions": ["v1"],
       "publicWebUse": "yes",
-      "note": "Interim default for initial use. Replace with an Ironfleet-owned image as v2."
+      "note": "Interim default for initial use while Epic is the first customer. Use rights to settle with Epic later; replace with an Ironfleet-owned image as v2."
     },
     "epic-e1000": {
       "label": "Epic Aircraft E1000",
       "current": "v1",
       "versions": ["v1"],
-      "publicWebUse": "to-confirm"
+      "publicWebUse": "yes",
+      "note": "In use for Epic, the first customer. Use rights to settle with Epic later."
     }
   }
 }
