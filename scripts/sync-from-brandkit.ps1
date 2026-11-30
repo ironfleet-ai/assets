@@ -34,32 +34,34 @@ if (Test-Path $dest) {
     throw "'$dest' already exists. Published versions don't change: publish a new version folder instead."
 }
 
-# Public files only: logos for email (PNG) and web (SVG).
-$files = @(
-    'logos/png/ironfleet-lockup-color-on-light-400.png',
-    'logos/png/ironfleet-lockup-color-on-light-800.png',
-    'logos/png/ironfleet-lockup-color-on-dark-400.png',
-    'logos/png/ironfleet-lockup-color-on-dark-800.png',
-    'logos/png/ironfleet-lockup-mono-white-400.png',
-    'logos/png/ironfleet-lockup-mono-white-800.png',
-    'logos/png/ironfleet-mark-color-64.png',
-    'logos/png/ironfleet-mark-color-128.png',
-    'logos/png/ironfleet-mark-color-256.png',
-    'logos/png/ironfleet-mark-color-512.png',
-    'logos/svg/ironfleet-lockup-color-on-light.svg',
-    'logos/svg/ironfleet-lockup-color-on-dark.svg',
-    'logos/svg/ironfleet-lockup-mono-white.svg',
-    'logos/svg/ironfleet-mark-color.svg'
-)
+# Public files only. Key = path in the brandkit, value = file name on assets.ironfleet.ai.
+$files = [ordered]@{
+    'logos/png/ironfleet-lockup-color-on-light-400.png' = 'ironfleet-lockup-color-on-light-400.png'
+    'logos/png/ironfleet-lockup-color-on-light-800.png' = 'ironfleet-lockup-color-on-light-800.png'
+    'logos/png/ironfleet-lockup-color-on-dark-400.png'  = 'ironfleet-lockup-color-on-dark-400.png'
+    'logos/png/ironfleet-lockup-color-on-dark-800.png'  = 'ironfleet-lockup-color-on-dark-800.png'
+    'logos/png/ironfleet-lockup-mono-white-400.png'     = 'ironfleet-lockup-mono-white-400.png'
+    'logos/png/ironfleet-lockup-mono-white-800.png'     = 'ironfleet-lockup-mono-white-800.png'
+    'logos/png/ironfleet-mark-color-64.png'             = 'ironfleet-mark-color-64.png'
+    'logos/png/ironfleet-mark-color-128.png'            = 'ironfleet-mark-color-128.png'
+    'logos/png/ironfleet-mark-color-256.png'            = 'ironfleet-mark-color-256.png'
+    'logos/png/ironfleet-mark-color-512.png'            = 'ironfleet-mark-color-512.png'
+    'logos/svg/ironfleet-lockup-color-on-light.svg'     = 'ironfleet-lockup-color-on-light.svg'
+    'logos/svg/ironfleet-lockup-color-on-dark.svg'      = 'ironfleet-lockup-color-on-dark.svg'
+    'logos/svg/ironfleet-lockup-mono-white.svg'         = 'ironfleet-lockup-mono-white.svg'
+    'logos/svg/ironfleet-mark-color.svg'                = 'ironfleet-mark-color.svg'
+    # Dark banner with logo and tagline (938x128), the same image the email signature uses.
+    'templates/email-signature/banner.png'              = 'ironfleet-email-banner-dark-938.png'
+}
 
-$missing = @($files | Where-Object { -not (Test-Path (Join-Path $Brandkit $_)) })
+$missing = @($files.Keys | Where-Object { -not (Test-Path (Join-Path $Brandkit $_)) })
 if ($missing.Count -gt 0) {
     throw "Missing from brandkit: $($missing -join ', ')"
 }
 
 New-Item -ItemType Directory -Path $dest | Out-Null
-foreach ($file in $files) {
-    Copy-Item -Path (Join-Path $Brandkit $file) -Destination $dest
+foreach ($source in $files.Keys) {
+    Copy-Item -Path (Join-Path $Brandkit $source) -Destination (Join-Path $dest $files[$source])
 }
 
 git -C $repo add -- (Join-Path 'brand' $Version)
@@ -69,4 +71,4 @@ if (-not $NoPush) {
 }
 
 Write-Host "Published $($files.Count) files to brand/$Version."
-Write-Host "Example: https://assets.ironfleet.ai/brand/$Version/ironfleet-lockup-color-on-light-400.png"
+Write-Host "Example: https://assets.ironfleet.ai/brand/$Version/ironfleet-email-banner-dark-938.png"
