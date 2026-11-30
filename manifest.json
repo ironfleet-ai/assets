@@ -1,21 +1,29 @@
 {
-  "description": "Artwork the sign-in theme may show. The theme falls back to 'default' for an unknown key, a missing version, or a license that is not cleared for public web use or has expired. While 'default' has no version, the theme shows its plain gradient.",
+  "description": "Artwork the sign-in theme may show. The theme uses an entry only if 'current' is set and 'publicWebUse' is 'yes'; otherwise it falls back to 'default', then to the built-in copy of default inside the theme, then to 'fallbackGradient'.",
   "files": [
     "hero-3840x2160.webp",
     "hero-1920x1080.webp",
     "signin-panel-1520x1800.webp",
     "signin-panel-760x900.webp"
   ],
+  "fallbackGradient": {
+    "type": "radial",
+    "center": "74% 30%",
+    "stops": ["#1B1E23 0%", "#15181D 28%", "#0F1A29 58%", "#0B1727 100%"]
+  },
   "artwork": {
     "default": {
-      "label": "Ironfleet default",
-      "current": null,
-      "versions": []
+      "label": "Ironfleet default (interim: Epic E1000 render)",
+      "current": "v1",
+      "versions": ["v1"],
+      "publicWebUse": "yes",
+      "note": "Interim default for initial use. Replace with an Ironfleet-owned image as v2."
     },
     "epic-e1000": {
       "label": "Epic Aircraft E1000",
       "current": "v1",
-      "versions": ["v1"]
+      "versions": ["v1"],
+      "publicWebUse": "to-confirm"
     }
   }
 }
