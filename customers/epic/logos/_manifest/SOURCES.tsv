@@ -1,0 +1,29 @@
+NOT SAVED: https://epicaircraft.com/wp-content/uploads/2025/09/E1000-AX-Logo.svg (published SVG has an <image> element with no data; use e1000-ax-logo.png). Also empty: Logo-E1000-AX-Hori-Wht-1.svg (empty rect).
+apple-touch-icon.png	https://epicaircraft.com/kaliberjs/images/favicon/apple-touch-icon.png
+e1000-ax-horizontal-white-hires.png	https://epicaircraft.com/wp-content/uploads/2025/03/Logo-E1000-AX-Hori-Wht.png (23063x2623 RGBA, white-on-transparent; used on epicaircraft.com homepage)
+e1000-ax-horizontal-white-repaired.svg	REPAIRED copy of e1000-ax-horizontal-white.svg (published file had its <style> and <clipPath> wrapper stripped; restored)
+e1000-ax-horizontal-white.svg	https://epicaircraft.com/wp-content/uploads/2025/03/Logo-E1000-AX-Hori-Wht.svg
+e1000-ax-logo.png	https://epicaircraft.com/wp-content/uploads/2025/09/E1000-AX-Logo.png
+e1000-ax-white-logo-web.png	https://epicaircraft.com/wp-content/uploads/2026/11/Epic-E1000-AX-White-Logo-Web.png
+e1000-gx-stacked-gradient-black-repaired.svg	REPAIRED copy of e1000-gx-stacked-gradient-black.svg (published file draws off-canvas at x≈-456.6; only viewBox origin shifted to -456.6229)
+e1000-gx-stacked-gradient-black.svg	https://epicaircraft.com/wp-content/uploads/2023/12/Logo_Stacked_E1000-GX-Gradient-black.svg
+e1000-gx-stacked-gradient-white.svg	https://epicaircraft.com/wp-content/uploads/2023/12/Logo_Stacked_E1000-GX-Gradient-white.svg
+e1000-gx-tour-white.png	https://epicaircraft.com/wp-content/uploads/2023/12/LogoE1000-GX-Tour-white.png
+e1000-gx-tour-white.svg	https://epicaircraft.com/wp-content/uploads/2023/12/LogoE1000-GX-Tour-white.svg
+epic-aircraft-logo.svg	https://epicaircraft.com/wp-content/uploads/2023/11/epic-aircraft-logo.svg
+epic-connect-white.svg	https://epicaircraft.com/wp-content/uploads/2026/01/Logo-Epic-Connect-White.svg
+epic-demo-tour-2025-repaired.svg	REPAIRED copy of epic-demo-tour-2025.svg (published file had its <style> element stripped; restored)
+epic-demo-tour-2025.svg	https://epicaircraft.com/wp-content/uploads/2024/12/Epic-Logo-Demo-Tour-2025.svg
+epic-direct-logo.svg	https://epicaircraft.com/wp-content/uploads/2023/11/Epic-Direct-logo.svg
+epic-header-symbol-white.svg	DERIVED from epic-header-symbol.svg: fill changed #171e45 -> #fff, mirroring the site's own CSS state `.SiteHeader.is-light{fill:#fff}` (on #00124a background)
+epic-header-symbol.svg	https://epicaircraft.com/ (inline <svg class="SiteHeader-logo"> in site header; fill #171e45 from CSS .SiteHeader{fill:#171e45})
+epic-header-wordmark-white.svg	DERIVED from epic-header-wordmark.svg: same reversal as above
+epic-header-wordmark.svg	https://epicaircraft.com/ (inline <svg class="SiteHeader-logoText"> in site header; fill #171e45 from CSS)
+favicon-16x16.png	https://epicaircraft.com/kaliberjs/images/favicon/favicon-16x16.png
+favicon-32x32.png	https://epicaircraft.com/kaliberjs/images/favicon/favicon-32x32.png
+favicon.ico	https://epicaircraft.com/kaliberjs/images/favicon/favicon.ico
+legacy-epic-logo-v3-black.png	https://epicaircraft.com/wp-content/uploads/2018/05/Epic-Logo-V3-Black-300x97-1.png
+legacy-epic-logo-v3-white.png	https://epicaircraft.com/wp-content/uploads/2018/05/Epic-Logo-V3-White-300x97-1.png
+safari-pinned-tab.svg	https://epicaircraft.com/kaliberjs/images/favicon/safari-pinned-tab.svg
+us-tour-logo-white.svg	https://epicaircraft.com/wp-content/uploads/2025/10/US-Tour-Logo-white.svg
+us-tour-logo.svg	https://epicaircraft.com/wp-content/uploads/2025/10/US-Tour-Logo.svg
